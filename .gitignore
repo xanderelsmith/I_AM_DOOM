@@ -1,0 +1,16 @@
+# Large pre-built archives (upload these as GitHub Release assets instead of Git blobs)
+Release/*.zip
+*.deskthemepack
+*.themepack
+
+# Raw/backup source intermediates
+Icons/Raw/
+Sounds/SFX_Only/
+Sounds/Raw_Voices/
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
+.DS_Store

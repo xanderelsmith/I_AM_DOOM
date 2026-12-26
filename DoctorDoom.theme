@@ -1,0 +1,113 @@
+; Copyright (c) Latverian Royal Tech — Doctor Doom Windows 10/11 Theme
+; Install via Install-DoctorDoomTheme.ps1 or double-click DoctorDoom-Latveria.deskthemepack
+
+[Theme]
+DisplayName=Doctor Doom — Latveria
+ThemeId={D00A1A7E-5E10-4D00-A110-1A7BE71A0001}
+
+; Computer - This PC (Doctor Doom Hooded Mask)
+[CLSID\{20D04FE0-3AEA-1069-A2D8-08002B30309D}\DefaultIcon]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Icons\doom_this_pc.ico
+
+; UsersFiles (Doctor Doom Armored Gauntlet & Emerald Orb)
+[CLSID\{59031A47-3F72-44A7-89C5-5595FE6B30EE}\DefaultIcon]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Icons\doom_user_files.ico
+
+; Network (Latverian Arcane Portal Globe)
+[CLSID\{F02C1A0D-BE21-4350-88B0-7367FC96EF3C}\DefaultIcon]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Icons\doom_network.ico
+
+; Recycle Bin (Dormant / Surging Doombot Head)
+[CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\DefaultIcon]
+Full=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Icons\doom_recycle_full.ico
+Empty=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Icons\doom_recycle_empty.ico
+
+[Control Panel\Desktop]
+Wallpaper=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Wallpapers\01_Castle_Doom_Latveria.jpg
+TileWallpaper=0
+WallpaperStyle=10
+Pattern=
+
+[Slideshow]
+Interval=1800000
+Shuffle=1
+ImagesRootPath=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Wallpapers
+
+[Control Panel\Colors]
+Background=6 12 9
+Hilight=20 122 62
+HilightText=240 248 242
+ActiveTitle=14 68 38
+GradientActiveTitle=20 122 62
+InactiveTitle=24 30 28
+GradientInactiveTitle=36 44 40
+
+[VisualStyles]
+Path=%ResourceDir%\Themes\Aero\Aero.msstyles
+ColorStyle=NormalColor
+Size=NormalSize
+AutoColorization=0
+ColorizationColor=0XC4147A3E
+VisualStyleVersion=10
+SystemMode=Dark
+AppMode=Dark
+
+[Control Panel\Cursors]
+AppStarting=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_appstarting.cur
+Arrow=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_arrow.cur
+Crosshair=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_cross.cur
+Hand=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_hand.cur
+Help=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_help.cur
+IBeam=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_ibeam.cur
+No=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_no.cur
+NWPen=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_nwpen.cur
+SizeAll=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_sizeall.cur
+SizeNESW=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_sizenesw.cur
+SizeNS=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_sizens.cur
+SizeNWSE=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_sizenwse.cur
+SizeWE=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_sizewe.cur
+UpArrow=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_uparrow.cur
+Wait=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Cursors\doom_wait.cur
+DefaultValue=Doctor Doom (White)
+
+[Sounds]
+SchemeName=Doctor Doom (Latveria)
+
+[AppEvents\Schemes\Apps\.Default\WindowsLogon\.Current]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Sounds\Doom_WindowsLogon.wav
+
+[AppEvents\Schemes\Apps\.Default\WindowsLogoff\.Current]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Sounds\Doom_WindowsLogoff.wav
+
+[AppEvents\Schemes\Apps\.Default\Notification.Default\.Current]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Sounds\Doom_Notification.wav
+
+[AppEvents\Schemes\Apps\.Default\.Default\.Current]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Sounds\Doom_DefaultBeep.wav
+
+[AppEvents\Schemes\Apps\.Default\SystemAsterisk\.Current]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Sounds\Doom_Asterisk.wav
+
+[AppEvents\Schemes\Apps\.Default\SystemExclamation\.Current]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Sounds\Doom_Exclamation.wav
+
+[AppEvents\Schemes\Apps\.Default\SystemHand\.Current]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Sounds\Doom_CriticalStop.wav
+
+[AppEvents\Schemes\Apps\.Default\DeviceConnect\.Current]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Sounds\Doom_DeviceConnect.wav
+
+[AppEvents\Schemes\Apps\.Default\DeviceDisconnect\.Current]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Sounds\Doom_DeviceDisconnect.wav
+
+[AppEvents\Schemes\Apps\.Default\WindowsUAC\.Current]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Sounds\Doom_WindowsUAC.wav
+
+[AppEvents\Schemes\Apps\Explorer\EmptyRecycleBin\.Current]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Sounds\Doom_EmptyRecycleBin.wav
+
+[AppEvents\Schemes\Apps\Explorer\Navigating\.Current]
+DefaultValue=%LOCALAPPDATA%\Microsoft\Windows\Themes\DoctorDoom\Sounds\Doom_NavigationStart.wav
+
+[MasterThemeSelector]
+MTSM=RJSPBS
