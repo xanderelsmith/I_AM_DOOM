@@ -1,10 +1,29 @@
 # I AM DOOM — Ultimate Windows 10 & 11 Theme Pack
 
+> *"All of you have lived stolen lives. But now... you must give them back."* — **Victor von Doom**
+
 <p align="center">
-  <img src="Release/Selar_Cover_DoctorDoom_Theme_Square.jpg" alt="I AM DOOM — Doctor Doom Latveria Windows Theme" width="520" />
+  <img src="Release/Selar_Cover_DoctorDoom_Theme_Square.jpg" alt="I AM DOOM — Doctor Doom Latveria Windows Theme" width="480" />
 </p>
 
 Transform your Windows 10 or Windows 11 desktop into **Castle Doom (Latveria)** — complete with 38 high-resolution wallpapers, 15 custom glowing neon-emerald & white mouse cursors, 9 custom Doctor Doom & Marvel desktop icons, Lock Screen integration, and 12 custom Windows action sounds featuring iconic Doctor Doom voice lines.
+
+---
+
+## Sample Previews
+
+> *"Hell answers to me! For I am DOOM!"*
+
+<p align="center">
+  <img src="Wallpapers/02_Doctor_Doom_Obsidian.jpg" alt="Doctor Doom Obsidian Minimalist Wallpaper" width="48%" />
+  <img src="Wallpapers/37_Movie_doctor_doom_holding_stormbreaker_5h.jpg" alt="Doctor Doom Holding Stormbreaker 5K" width="48%" />
+</p>
+<p align="center">
+  <img src="Wallpapers/01_Castle_Doom_Latveria.jpg" alt="Castle Doom Latveria Aurora Wallpaper" width="48%" />
+  <img src="Wallpapers/25_Movie_doctor_doom_thor_avengers_doomsday_2026_zn.jpg" alt="Doctor Doom vs Thor Avengers Doomsday 4K" width="48%" />
+</p>
+
+> *"I was a god, Valeria. I found it... beneath me."* — **Doctor Doom**
 
 ---
 
@@ -80,3 +99,7 @@ All build scripts are open source inside `Scripts/`:
 
 ## License
 Scripts and original theme assets are released under the [MIT License](LICENSE). Doctor Doom and Marvel imagery/audio remain the property of their respective copyright holders.
+
+---
+
+> *"Doctor Doom does not beg. All hope lies in Doom."* 👑💚
